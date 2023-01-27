@@ -1,0 +1,2 @@
+HMC5883L bir manyetometre sensörüdür ve aracın pusula görevini üstlenmektedir. 0-360 derece arasında değer vermektedir. Hedef konuma gitmek için aracın manyetik kuzey ile yaptığı açıyı tespit eder. Daha sonra manyetik kuzey açısı ile hedef konum ile arasında bulunan açı haversine formülü ile elde edilir ve aracın doğru yönde hareket etmesi sağlanır.
+![download](https://user-images.githubusercontent.com/102324700/215074384-56a06d10-5e77-4b0a-9189-c7c85f2459c6.jpeg)
